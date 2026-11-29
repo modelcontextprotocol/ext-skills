@@ -103,6 +103,26 @@ Findings from implementations are shared as [GitHub issues](https://github.com/m
 - Write "Not documented" for missing details instead of inferring them
 - Attribute community input with GitHub handles and link to the source where possible
 
+### Listing Implementations
+
+[docs/implementations.md](docs/implementations.md) is a broad, community-maintained list. While the extension is new, the Working Group errs toward adding projects, including small ones, and may prune the list at a later date.
+
+A row should:
+
+- Link to public source code, or to public documentation for a hosted or closed-source product
+- Use a status from the legend, with a link to the tracking issue or PR where one exists
+- Describe in one line what the implementation does with the extension, without marketing copy
+
+SDKs, frameworks, gateways, and hosts are listed if they meet the points above. Servers are listed if they are of broad interest: a server maintained by the organization behind a widely used product, or a community server others can reuse, such as a reference server or one that serves skills from any source. A one-off server for a single person's or company's own product is usually not listed.
+
+Conformance results from the [conformance suite](https://github.com/modelcontextprotocol/conformance) are encouraged and noted in the row. They are not required.
+
+Maintainers may decline or remove a row when:
+
+- The link mainly sends traffic to a commercial page with little about the implementation
+- The project or its maintainers have no history that can be checked independently. A listing on an MCP project page should not lend credibility to a package that could be used in a supply chain attack
+- The project is a one-off server of narrow interest
+
 ### Community Input
 
 When adding quotes or input from community discussions:
