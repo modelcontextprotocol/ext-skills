@@ -113,11 +113,10 @@ A row should:
 - Use a status from the legend, with a link to the tracking issue or PR where one exists
 - Describe in one line what the implementation does with the extension, without marketing copy
 
-Every listed implementation, whether an SDK, framework, server, gateway, or host, should also be of broad interest, shown by at least one of:
+Every listed implementation, whether an SDK, framework, server, gateway, or host, should also be of broad interest. That means one of:
 
 - It is maintained by the organization behind an established product or service
-- People other than its author use it, for example through dependents, downloads, or issues and PRs from others
-- It is published as a released package or a hosted service others can sign up for, with a history of maintenance
+- People other than its author use it, for example through dependents, downloads, or issues and PRs from others, and it is published as a released package or a hosted service others can sign up for, with a history of maintenance
 
 A project that does not meet these yet can open a new PR once it has users.
 
