@@ -15,4 +15,8 @@ Changes are proposed here. The vehicle is a dated entry in [`docs/decisions.md`]
 
 When a decision supersedes or amends an earlier one, add a forward pointer to the earlier entry's `**Status:**` line rather than rewriting the entry. The log is an auditable trace of the group's reasoning over time, not a snapshot of current state.
 
+## Adding or reviewing implementation entries
+
+Before adding a row to [`docs/implementations.md`](docs/implementations.md), or reviewing a PR that adds one, check it against [Listing Implementations](CONTRIBUTING.md#listing-implementations) in CONTRIBUTING.md. The criteria apply to every table: SDKs and frameworks, servers, gateways, and hosts. Flag a row that fails the criteria to the maintainers instead of adding it.
+
 See [CONTRIBUTING.md](CONTRIBUTING.md) for participation, meetings, decision-making authority, and full decision-log guidance.

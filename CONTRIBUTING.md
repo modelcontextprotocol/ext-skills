@@ -103,6 +103,33 @@ Findings from implementations are shared as [GitHub issues](https://github.com/m
 - Write "Not documented" for missing details instead of inferring them
 - Attribute community input with GitHub handles and link to the source where possible
 
+### Listing Implementations
+
+[docs/implementations.md](docs/implementations.md) is a broad, community-maintained list. While the extension is new, the Working Group errs toward listing projects that meet these criteria, and may prune the list at a later date.
+
+A row should:
+
+- Link to public source code, or to public documentation for a hosted or closed-source product
+- Use a status from the legend, with a link to the tracking issue or PR where one exists
+- Describe in one line what the implementation does with the extension, without marketing copy
+
+Every listed implementation, whether an SDK, framework, server, gateway, or host, should also be of broad interest, shown by at least one of:
+
+- It is maintained by the organization behind an established product or service
+- People other than its author use it, for example through dependents, downloads, or issues and PRs from others
+- It is published as a released package or a hosted service others can sign up for, with a history of maintenance
+
+A project that does not meet these yet can open a new PR once it has users.
+
+Closed-source and hosted-only implementations are listed only when an established organization runs them, with public documentation that names that organization. Skills are instructions loaded into an agent's context, and without source the only basis for trust is the operator.
+
+Maintainers may also decline or remove a row when:
+
+- The link mainly sends traffic to a commercial page with little about the implementation
+- The project or its maintainers have no history that can be checked independently
+
+Conformance results are encouraged and noted in the row. They are not required. Run the official [conformance suite](https://github.com/modelcontextprotocol/conformance#quick-start), whose [`sep-2640.yaml`](https://github.com/modelcontextprotocol/conformance/blob/main/src/seps/sep-2640.yaml) maps each check to the specification text it tests, and name the suite version and protocol revisions tested.
+
 ### Community Input
 
 When adding quotes or input from community discussions:
