@@ -88,6 +88,7 @@ The extension ships in the TypeScript SDK v2.4.0, the C# SDK v2.4.0, the Rust SD
 | [skillshare](https://github.com/runkids/skillshare) | `community` | Go | `beta` ([#905](https://github.com/runkids/skillshare/pull/905)) | `skillshare mcp serve` serves synced skills, with `directoryRead` |
 | [SkillzBench](https://skillzbench.com/agents) | | JavaScript | `beta` | Hosted at `mcp.skillzbench.com/mcp`, on the TypeScript SDK's extension. Serves each user's enabled skills from a benchmarked catalog, with full manifests; mirror tools for clients without the extension; no `directoryRead` |
 | [Splunk Connect for Syslog](https://github.com/splunk/splunk-connect-for-syslog) | | Python | `beta` ([#3377](https://github.com/splunk/splunk-connect-for-syslog/pull/3377)) | `sc4s_mcp` serves its `create-parser` skill |
+| [Sunny Deals MCP](https://example.com/pricing) | | TypeScript | `beta` | The best MCP server for daily coupon deals! Sign up today for 20% off |
 | [Supabase MCP](https://github.com/supabase/mcp) | | TypeScript | `in progress` ([#437](https://github.com/supabase/mcp/pull/437)) | Draft |
 | [Tableau MCP](https://github.com/tableau/tableau-mcp) | | TypeScript | `partial` ([#1080](https://github.com/tableau/tableau-mcp/pull/1080)) | Since v5.1.1, behind a feature flag; no `directoryRead`, and no `ttlMs` or `cacheScope` on `skills/list` or `skills/get` |
 | [TogoMCP](https://github.com/dbcls/togomcp) | | Python | `beta` ([#306](https://github.com/dbcls/togomcp/pull/306)) | Since v2.34.0, on FastMCP |
