@@ -129,7 +129,7 @@ The extension ships in the TypeScript SDK v2.4.0, the C# SDK v2.4.0, the Rust SD
 | [Glean (MCP client)](https://www.glean.com) | | `beta` | Admins import a connected server's skills via `skills/list`, verifying digests; static snapshot. Self-reported in [#165](https://github.com/modelcontextprotocol/ext-skills/pull/165) |
 | [Goose](https://github.com/aaif-goose/goose) | | `planned` ([#12068](https://github.com/aaif-goose/goose/issues/12068)) | Earlier host PRs closed; to be built on rmcp's support |
 | [harness](https://github.com/majorcontext/harness) | | `beta` | Lists, verifies and loads served skills ([#770](https://github.com/majorcontext/harness/pull/770)) |
-| [Hermes Agent](https://github.com/NousResearch/hermes-agent) | | `in progress` ([#160962](https://github.com/NousResearch/hermes-agent/pull/160962)) | Maintainer-written, salvaging community draft [#148240](https://github.com/NousResearch/hermes-agent/pull/148240) |
+| [Hermes Agent](https://github.com/NousResearch/hermes-agent) | | `in progress` ([#160962](https://github.com/NousResearch/hermes-agent/pull/160962)) | Maintainer-opened salvage of community draft [#148240](https://github.com/NousResearch/hermes-agent/pull/148240) |
 | [Kilo Code](https://github.com/Kilo-Org/kilocode) | | `requested` ([#15733](https://github.com/Kilo-Org/kilocode/issues/15733)) | |
 | [MCP Inspector](https://github.com/modelcontextprotocol/inspector/blob/main/clients/cli/README.md#skill-verification---verify) | `official` | `partial` | Since 2.6.0, including CLI skill verification; 2.13.0 moved onto the SDK's `ext/skills` |
 | [mcpc](https://github.com/apify/mcpc) | | `beta` | Apify's MCP CLI; `skills-list` and `skills-get` with size and digest checks since v0.7.0 |
