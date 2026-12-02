@@ -51,6 +51,7 @@ The extension ships in the TypeScript SDK v2.4.0, the C# SDK v2.4.0, the Rust SD
 | [authentik CLI](https://github.com/goauthentik/platform) | | Rust | `beta` ([#1823](https://github.com/goauthentik/platform/pull/1823)) | `ak` serves two bundled skills since v0.73.0 |
 | [Azure MCP Server](https://github.com/microsoft/mcp) | | C# | `planned` ([#3655](https://github.com/microsoft/mcp/issues/3655)) | |
 | [basic-memory](https://github.com/basicmachines-co/basic-memory) | | Python | `beta` ([#2022](https://github.com/basicmachines-co/basic-memory/pull/2022)) | On FastMCP |
+| [BestPrice](https://github.com/TheBestCo/bestprice-mcp) | | JavaScript | `beta` | Hosted at `mcp.bestprice.gr/mcp`, no sign-in. Serves one `bestprice-shopping` skill with digest and size, `ttlMs` of 300000 and `cacheScope` `public`; no `directoryRead` |
 | [Brewale](https://brewale.dev/docs#skills-over-mcp) | | TypeScript | `beta` | Hosted. Org, project and personal skills with per-user access; `directoryRead`; passes the conformance server scenarios |
 | [Capgo](https://github.com/Cap-go/capgo.app) | | TypeScript | `beta` ([#4080](https://github.com/Cap-go/capgo.app/pull/4080)) | Hosted. Mirror tools for clients without the extension |
 | [Cloudflare API MCP server](https://github.com/cloudflare/mcp) | | TypeScript | `beta` | Hosted. Serves the [cloudflare/skills](https://github.com/cloudflare/skills) repo with full manifests; no `directoryRead` |
