@@ -156,10 +156,10 @@ The extension ships in the TypeScript SDK v2.4.0, the C# SDK v2.4.0, the Rust SD
 
 | Implementation | Category | Status | Notes |
 | :--- | :--- | :--- | :--- |
-| [MCP Inspector](https://github.com/modelcontextprotocol/inspector/blob/main/clients/cli/README.md#skill-verification---verify) | `official` | `partial` | Since 2.6.0, including CLI skill verification; 2.13.0 moved onto the SDK's `ext/skills` |
 | [agent-harness](https://github.com/ar27111994/agent-harness) | `community` | `planned` ([#492](https://github.com/ar27111994/agent-harness/issues/492)) | Digest-pinned skill store |
 | [agentpool](https://github.com/phil65/agentpool) | `community` | `beta` | Consumes and serves skills on FastMCP 4.2 |
 | [Agno](https://github.com/agno-agi/agno) | | `in progress` ([#11026](https://github.com/agno-agi/agno/pull/11026)) | Maintainer-written, in review |
+| [Antigravity](https://github.com/google-antigravity/antigravity-cli) | | `requested` ([#2211](https://github.com/google-antigravity/antigravity-cli/issues/2211)) | Loads skills only from local directories and installed plugins today |
 | [APM](https://github.com/microsoft/apm) | | `requested` ([#3721](https://github.com/microsoft/apm/issues/3721)) | Agent Package Manager; request to install skills that servers publish. Deferred by a maintainer pending a design |
 | [ChatGPT and Codex](https://developers.openai.com/plugins) | | `planned` | Skill import at plugin submission was rolled back in November 2026 until support ships across ChatGPT and Codex ([OpenAI in the working group Discord](https://discord.com/channels/1358869848138059966/1566650178935726231)) |
 | [Cherry Studio](https://github.com/CherryHQ/cherry-studio) | | `partial` ([#22382](https://github.com/CherryHQ/cherry-studio/pull/22382)) | Discovery and verified loading through tools; rejects `"dynamic"` skills. Since v2.2.5 |
@@ -173,6 +173,7 @@ The extension ships in the TypeScript SDK v2.4.0, the C# SDK v2.4.0, the Rust SD
 | [harness](https://github.com/majorcontext/harness) | | `beta` | Lists, verifies and loads served skills ([#770](https://github.com/majorcontext/harness/pull/770)) |
 | [Hermes Agent](https://github.com/NousResearch/hermes-agent) | | `in progress` ([#137746](https://github.com/NousResearch/hermes-agent/pull/137746)) | Community PR, no maintainer review yet |
 | [Kilo Code](https://github.com/Kilo-Org/kilocode) | | `requested` ([#15733](https://github.com/Kilo-Org/kilocode/issues/15733)) | |
+| [MCP Inspector](https://github.com/modelcontextprotocol/inspector/blob/main/clients/cli/README.md#skill-verification---verify) | `official` | `partial` | Since 2.6.0, including CLI skill verification; 2.13.0 moved onto the SDK's `ext/skills` |
 | [mcpc](https://github.com/apify/mcpc) | | `beta` | Apify's MCP CLI; `skills-list` and `skills-get` with size and digest checks since v0.7.0 |
 | [mcpfs](https://github.com/openai/mcpfs) | | `prototype` | OpenAI developer demo that mounts MCP servers as a read-only filesystem; skills appear under `skills/` after digest and size checks |
 | [MCPJam Inspector](https://github.com/MCPJam/inspector) | | `beta` | App, CLI and SDK; verifies digests and frontmatter, namespaces skills by server. Aligned with the released spec in v3.17.0 |
