@@ -83,6 +83,7 @@ The extension ships in the TypeScript SDK v2.4.0, the C# SDK v2.4.0, the Rust SD
 | [Prefect MCP server](https://github.com/PrefectHQ/prefect-mcp-server) | | Python | `in progress` ([#245](https://github.com/PrefectHQ/prefect-mcp-server/pull/245)) | |
 | [RavenDB MCP](https://github.com/ravendb/ravendb-mcp) | | C# | `beta` ([#38](https://github.com/ravendb/ravendb-mcp/pull/38)) | On the C# SDK's skills package |
 | [Repliers MCP server](https://github.com/Repliers-io/mcp-server) | | JavaScript | `beta` | Serves its skills for ChatGPT's import ([#26](https://github.com/Repliers-io/mcp-server/pull/26)) |
+| [rust-faf-mcp](https://github.com/Wolfe-Jam/rust-faf-mcp) | `community` | Rust | `beta` ([#35](https://github.com/Wolfe-Jam/rust-faf-mcp/pull/35)) | On rmcp's native `skills/list` and `skills/get` since 0.9.2; serves one bundled skill over stdio |
 | [Salesforce B2C DX MCP](https://github.com/SalesforceCommerceCloud/b2c-developer-tooling) | | TypeScript | `beta` | `@salesforce/b2c-dx-mcp` since 3.3.0; no `directoryRead` |
 | [Shopify](https://help.shopify.com/en/manual/apps/connecting-ai-tools) | | | `beta` | Hosted at `setup.shopify.com/mcp`. Serves `admin-graphql` and `editing-themes` skills; no `directoryRead` |
 | [skillshare](https://github.com/runkids/skillshare) | `community` | Go | `beta` ([#905](https://github.com/runkids/skillshare/pull/905)) | `skillshare mcp serve` serves synced skills, with `directoryRead` |
