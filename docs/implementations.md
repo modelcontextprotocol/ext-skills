@@ -8,7 +8,7 @@ Example servers, SDKs, and hosts that serve or consume skills over MCP. Official
 
 Implementations that predate the SEP are recorded in the archived [related work](archive/related-work.md) and are not repeated here.
 
-To add or update a row, open a PR. Keep notes to one line.
+To add or update a row, open a PR. Keep notes to one line. See [Listing Implementations](../CONTRIBUTING.md#listing-implementations) for what is listed.
 
 ## SDKs and frameworks
 
