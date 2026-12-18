@@ -173,6 +173,7 @@ The extension ships in the TypeScript SDK v2.4.0, the C# SDK v2.4.0, the Rust SD
 | [harness](https://github.com/majorcontext/harness) | | `beta` | Lists, verifies and loads served skills ([#770](https://github.com/majorcontext/harness/pull/770)) |
 | [Hermes Agent](https://github.com/NousResearch/hermes-agent) | | `in progress` ([#137746](https://github.com/NousResearch/hermes-agent/pull/137746)) | Community PR, no maintainer review yet |
 | [Kilo Code](https://github.com/Kilo-Org/kilocode) | | `requested` ([#15733](https://github.com/Kilo-Org/kilocode/issues/15733)) | |
+| [Kiro](https://kiro.dev/) | | `beta` | Kiro CLI since 3.7.0 and Kiro IDE since 1.7.2, per the Kiro team's [client matrix entry](https://github.com/modelcontextprotocol/modelcontextprotocol/pull/3642) |
 | [MCP Inspector](https://github.com/modelcontextprotocol/inspector/blob/main/clients/cli/README.md#skill-verification---verify) | `official` | `partial` | Since 2.6.0, including CLI skill verification; 2.13.0 moved onto the SDK's `ext/skills` |
 | [mcpc](https://github.com/apify/mcpc) | | `beta` | Apify's MCP CLI; `skills-list` and `skills-get` with size and digest checks since v0.7.0 |
 | [mcpfs](https://github.com/openai/mcpfs) | | `prototype` | OpenAI developer demo that mounts MCP servers as a read-only filesystem; skills appear under `skills/` after digest and size checks |
