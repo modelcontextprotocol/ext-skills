@@ -443,3 +443,39 @@ The directory and identifier use the lifecycle stage, `beta`, to match `specific
 **Decision:** Add the criteria to [CONTRIBUTING.md](../CONTRIBUTING.md#listing-implementations). Beyond what the leads discussed, it adds three changes: broad interest is shown by checkable signals (an established organization behind the project, or both users other than the author and a released package or hosted service with a history of maintenance), the criteria apply to every table, and closed-source implementations are listed only when an established organization runs them.
 
 **Rationale:** The permissive default, the broad-interest bar, and the commercial-link and supply chain concerns come from the leads' discussion. Signals give reviewers something to check, where "broad interest" alone can be claimed by any project. Skills are instructions loaded into an agent's context, so a closed-source implementation can only be trusted as far as its operator. Rows already listed are not removed by this decision. The list may be pruned at a later date.
+
+---
+
+### 2026-12-19: Advertise Skills support in client capabilities
+
+**Status:** Proposed
+
+**Context:** The Skills specification defines the server declaration, but even the `skills/list` and `skills/get` examples send an empty `clientCapabilities` object. A server deciding whether to offer fallback tools needs to distinguish a client that can discover and read skills from one that only supports ordinary resources.
+
+**Decision:** Adopt the following client declaration for the next draft. Clients with Skills enabled **SHOULD** advertise support on each request, including `tools/list`. For protocol revision `2026-07-28` and later, this is the relevant part of `params._meta`:
+
+```json
+{
+  "io.modelcontextprotocol/clientCapabilities": {
+    "extensions": {
+      "io.modelcontextprotocol/skills": {}
+    }
+  }
+}
+```
+
+- A client advertising Skills **MUST** support discovery with `skills/list`, direct lookup by URI with `skills/get` without a prior listing, and on-demand file reads with `resources/read`. It **MUST** observe the server's Skills declaration before calling either Skills method. The host's verification and approval requirements still apply.
+- The client settings object has no defined fields. Clients **MUST NOT** send `directoryRead` as a client setting. Only the server's `directoryRead: true` permits a client to call `resources/directory/read`.
+- If the entry is absent, the server **MUST NOT** assume client support. It **MAY** offer fallback tools. Servers **SHOULD NOT** reject an otherwise valid `skills/list` or `skills/get` request solely because the client omitted the entry. Neither method requires the server to invoke a client capability.
+
+For implementations that already negotiate extensions through `initialize` on `2025-11-25` or earlier, the same entry goes in `params.capabilities.extensions`. This guidance does not change the extension's base protocol revision. Update the draft request examples to show the declaration.
+
+**Rationale:** In the linked dataset, 80 distinct client names advertise Skills under `extensions`. Of those, 76 use `{}` in at least one observation. An empty settings object follows MCP's existing convention and leaves room for future settings. Making advertisement a prerequisite for discovery would break clients following the published examples.
+
+A client can answer directory queries from a complete manifest. For dynamic skills, a client that implements directory reads may still decline the skill. A mirrored flag would therefore tell the server little about whether the host can use a particular skill.
+
+**References:**
+
+- [Skills capability negotiation](../specification/beta/skills.mdx#capability-negotiation) and [directory reads](../specification/beta/skills.mdx#directory-reads-and-the-held-entry)
+- [MCP extension negotiation](https://modelcontextprotocol.io/specification/2026-07-28/basic/versioning#extension-negotiation) and [initialization-based versions](https://modelcontextprotocol.io/extensions/overview#initialization-based-versions)
+- [MCP Clients dataset, deduplicated snapshot](https://huggingface.co/datasets/evalstate/mcp-clients/blob/6a13a612cc942d55a1cfff8b0e5e9e8d87f2755a/deduplicated/deduplicated-00000-of-00001.parquet)
